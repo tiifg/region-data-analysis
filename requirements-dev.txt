@@ -1,0 +1,6 @@
+-r requirements.txt
+osmium>=4,<5
+openpyxl>=3.1,<4
+lxml>=5
+pytest>=8
+nbformat>=5

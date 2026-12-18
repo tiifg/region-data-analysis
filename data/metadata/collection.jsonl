@@ -1,0 +1,9 @@
+{"date": "2026-12-17T21:16:54+00:00", "source": "OpenStreetMap", "status": "processed", "count": 3601, "coverage": {"outside_region": 90}}
+{"date": "2026-12-17T21:16:54+00:00", "source": "https://opendata.trudvsem.ru/api/v1/vacancies/region/0300000000000", "status": "processed", "count": 3870, "coverage": {"raw": 3871, "unique": 3870, "duplicates": 1, "mapped": 3824}}
+{"date": "2026-12-17T21:16:54+00:00", "source": "Росстат и Бурятстат", "status": "processed", "count": 23}
+{"date": "2026-12-17T21:18:37+00:00", "source": "OpenStreetMap", "status": "processed", "count": 3601, "coverage": {"outside_region": 90}}
+{"date": "2026-12-17T21:18:37+00:00", "source": "https://opendata.trudvsem.ru/api/v1/vacancies/region/0300000000000", "status": "processed", "count": 3870, "coverage": {"raw": 3871, "unique": 3870, "duplicates": 1, "mapped": 3824}}
+{"date": "2026-12-17T21:18:37+00:00", "source": "Росстат и Бурятстат", "status": "processed", "count": 23}
+{"date": "2026-12-17T21:25:02+00:00", "source": "OpenStreetMap", "status": "processed", "count": 3601, "coverage": {"outside_region": 90}}
+{"date": "2026-12-17T21:25:02+00:00", "source": "https://opendata.trudvsem.ru/api/v1/vacancies/region/0300000000000", "status": "processed", "count": 3870, "coverage": {"raw": 3871, "unique": 3870, "duplicates": 1, "mapped": 3824}}
+{"date": "2026-12-17T21:25:02+00:00", "source": "Росстат и Бурятстат", "status": "processed", "count": 23}

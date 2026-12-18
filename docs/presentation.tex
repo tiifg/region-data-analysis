@@ -1,0 +1,175 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+\usepackage{fontspec}
+\setsansfont{DejaVu Sans}
+\usepackage{polyglossia}
+\setmainlanguage{russian}
+\newfontfamily\cyrillicfont{DejaVu Serif}
+\newfontfamily\cyrillicfontsf{DejaVu Sans}
+\setmonofont{DejaVu Sans Mono}
+\newfontfamily\cyrillicfonttt{DejaVu Sans Mono}
+\usepackage{booktabs}
+\definecolor{navy}{HTML}{182F4B}
+\definecolor{wine}{HTML}{8A3447}
+\setbeamercolor{normal text}{fg=navy,bg=white}
+\setbeamercolor{frametitle}{fg=navy,bg=white}
+\setbeamercolor{structure}{fg=wine}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}{\hfill\color{navy!70}\insertframenumber\hspace{1em}\vspace{1em}}
+\setbeamersize{text margin left=8mm,text margin right=8mm}
+\newcommand{\imagefit}[1]{\IfFileExists{#1}{\includegraphics[width=\linewidth,height=.67\textheight,keepaspectratio]{#1}}{}}
+\begin{document}
+\begin{frame}[plain]
+\textcolor{wine}{\large Санкт-Петербургский государственный университет}\par
+\small Кафедра математической теории экономических решений\par
+\vspace{11mm}
+{\huge\bfseries Экономическая активность\par Республики Бурятия}\par
+\vspace{5mm}
+Информационно-аналитическая система\par
+\vfill
+Смахтина Яна Анатольевна · Санкт-Петербург, 2026
+\end{frame}
+\begin{frame}{Что исследует система}
+\large Выявляет, где сосредоточены наблюдаемые публикации о работе
+и размеченные объекты инфраструктуры, и позволяет сопоставить их
+с официальными муниципальными показателями.
+\vspace{6mm}
+\begin{itemize}
+\item Единая карта для труда, финансовой инфраструктуры, торговли и услуг.
+\item Профили 23 муниципалитетов и выгрузка данных под исследовательский вопрос.
+\item Математические сценарии сравнения территорий.
+\end{itemize}
+\end{frame}
+\begin{frame}{Информационная база}
+\begin{tabular}{p{.29\linewidth}p{.61\linewidth}}
+\toprule
+Объём & Источник \\
+\midrule
+971\,139 жителей & Росстат · население на 01.01.2025 \\
+3\,870 карточек & «Работа России» · 17.12.2026 \\
+3\,601 объект & OpenStreetMap · экстракт 17.12.2026 \\
+23 территории & Полигональные муниципальные границы OSM \\
+2016--2024 & ВРП в текущих ценах · Росстат \\
+2020--2024 & Муниципальные социально-экономические показатели · Бурятстат \\
+\bottomrule
+\end{tabular}
+\end{frame}
+\begin{frame}{Как формируется срез}
+\begin{enumerate}
+\item Получение открытых страниц API, публикаций и экстракта OSM.
+\item Проверка полноты, удаление дублей, сопоставление муниципальных кодов.
+\item Пространственный индекс границ и контроль координат.
+\item Сохранение CSV, GeoJSON, каталога и журнала.
+\item Показ и экспорт в Streamlit по сохранённой витрине.
+\end{enumerate}
+\end{frame}
+\begin{frame}{Обзор региона}
+\centering\imagefit{overview.png}
+\end{frame}
+\begin{frame}{Интерактивная экономическая карта}
+\centering\imagefit{map.png}
+\end{frame}
+\begin{frame}{ВРП и структура экономики}
+\begin{columns}[T]
+\begin{column}{.43\linewidth}
+{\Huge\bfseries 578,0}\par
+млрд руб. · ВРП, 2024
+\vspace{5mm}\par
+{\LARGE\bfseries 102,2\%}\par
+индекс физического объёма, 2024
+\end{column}
+\begin{column}{.52\linewidth}
+Отрасли с наибольшими долями ВДС в публикации Бурятстата за 2023 год
+\begin{itemize}
+\item Государственное управление · 11,5\%
+\item Строительство · 10,6\%
+\item Операции с недвижимостью · 10,0\%
+\end{itemize}
+\end{column}
+\end{columns}
+\end{frame}
+\begin{frame}{Рынок труда}
+\begin{columns}[T]
+\begin{column}{.32\linewidth}
+11\,006 заявленных мест\par
+1\,634 карточки в Улан-Удэ\par
+181,0 карточки на 10 тыс. жителей в Муйской территории
+\end{column}
+\begin{column}{.65\linewidth}
+\imagefit{labour.png}
+\end{column}
+\end{columns}
+\end{frame}
+\begin{frame}{Финансовая инфраструктура}
+\begin{columns}[T]
+\begin{column}{.42\linewidth}
+{\Huge\bfseries 102}\par
+банковских объекта в OSM
+\end{column}
+\begin{column}{.49\linewidth}
+{\Huge\bfseries 64}\par
+банкомата в OSM
+\end{column}
+\end{columns}
+\vspace{8mm}
+Карта служит для анализа размещения сети. Для оценки денежных потоков,
+кредитования и депозитов нужны финансовые ряды.
+\end{frame}
+\begin{frame}{Производство, торговля и услуги}
+\begin{tabular}{lr}
+\toprule
+Тип объекта OSM & Размечено \\
+\midrule
+Услуги & 1\,087 \\
+Прочая розничная торговля & 860 \\
+Туризм & 844 \\
+Продовольственная розница & 536 \\
+Добывающие объекты & 90 \\
+Производство & 18 \\
+\bottomrule
+\end{tabular}
+\end{frame}
+\begin{frame}{Муниципальные профили}
+\begin{columns}
+\begin{column}{.32\linewidth}
+Профиль объединяет население, публикации, зарплаты, инвестиции,
+МСП и инфраструктуру. Сравнение учитывает периоды и единицы измерения.
+\end{column}
+\begin{column}{.65\linewidth}
+\imagefit{profile.png}
+\end{column}
+\end{columns}
+\end{frame}
+\begin{frame}{Методы поддержки решений}
+\begin{itemize}
+\item $LQ=(n_{ij}/n_i)/(n_j/n)$ показывает специализацию в структуре публикаций.
+\item $HHI=\sum_j p_j^2$ оценивает концентрацию долей.
+\item Спирмен описывает ранговую связь доступных пар наблюдений.
+\item Взвешенная свёртка, Парето и изменение веса одного показателя образуют сравнение сценариев.
+\end{itemize}
+\end{frame}
+\begin{frame}{Каталог и качество OSM}
+\begin{itemize}
+\item Для каждого набора указаны источник, период, охват, поля и статус.
+\item 3\,600 из 3\,601 объектов OSM получили территориальную привязку.
+\item Полнота названий и адресов рассчитывается по каждой категории.
+\item Для проверки покрытия нужны независимые реестры с сопоставимыми единицами.
+\end{itemize}
+\end{frame}
+\begin{frame}{Что следует из данных}
+\begin{itemize}
+\item Улан-Удэ лидирует по числу карточек, Муйская территория — по числу карточек на жителя.
+\item Карта даёт наблюдаемые прокси размещения объектов и помогает формулировать гипотезы.
+\item Показатели МСП, зарплаты и вакансий относятся к разным периодам.
+\item Ёмкость, равновесные цены и полный спрос потребуют дополнительных данных и модели.
+\end{itemize}
+\end{frame}
+\begin{frame}{Воспроизводимый результат}
+\texttt{python -m pip install -r requirements.txt}\par
+\texttt{streamlit run app.py}\par
+\vspace{5mm}
+В комплекте интерактивная карта, муниципальная витрина, код подготовки,
+каталог, ноутбук и отчёт.
+\vspace{5mm}\par
+\href{https://github.com/tiifg/region-data-analysis}{Репозиторий проекта на GitHub}
+\end{frame}
+\end{document}

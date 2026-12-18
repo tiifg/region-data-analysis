@@ -1,0 +1,421 @@
+[
+  {
+    "id": "vacancies",
+    "title": "Карточки вакансий",
+    "source": "Работа России",
+    "url": "https://opendata.trudvsem.ru/api/v1/vacancies/region/0300000000000",
+    "period": "2026-12-17",
+    "coverage": "Республика Бурятия",
+    "grain": "Объявление",
+    "file": "vacancies.csv",
+    "format": "CSV",
+    "status": "Собран и обработан",
+    "limitations": "Один портал. В карточке может быть несколько рабочих мест. Точный адрес ограничен.",
+    "license": "Условия публикации источника",
+    "record_count": 3870,
+    "fields": [
+      "object_id",
+      "source_id",
+      "source",
+      "name",
+      "object_type",
+      "economic_domain",
+      "municipality_id",
+      "municipality_name",
+      "latitude",
+      "longitude",
+      "address",
+      "observation_date",
+      "collection_date",
+      "data_quality_status",
+      "sector",
+      "employer",
+      "salary_min",
+      "salary_max",
+      "currency",
+      "salary_offer",
+      "work_places"
+    ],
+    "missing_pct": {
+      "object_id": 0.0,
+      "source_id": 0.0,
+      "source": 0.0,
+      "name": 0.0,
+      "object_type": 0.0,
+      "economic_domain": 0.0,
+      "municipality_id": 0.08,
+      "municipality_name": 0.08,
+      "latitude": 1.19,
+      "longitude": 1.19,
+      "address": 0.0,
+      "observation_date": 0.0,
+      "collection_date": 0.0,
+      "data_quality_status": 0.0,
+      "sector": 0.0,
+      "employer": 4.42,
+      "salary_min": 0.08,
+      "salary_max": 0.1,
+      "currency": 0.0,
+      "salary_offer": 0.03,
+      "work_places": 0.0
+    },
+    "received": "2026-12-17T21:13:37.536032+00:00",
+    "units": {
+      "work_places": "рабочих мест",
+      "salary_offer": "руб.",
+      "latitude": "градусы WGS 84",
+      "longitude": "градусы WGS 84"
+    }
+  },
+  {
+    "id": "osm",
+    "title": "Размеченные экономические объекты",
+    "source": "OpenStreetMap",
+    "url": "https://download.openstreetmap.fr/extracts/russia/siberian_federal_district/buryatia_republic.osm.pbf",
+    "period": "2026-12-17",
+    "coverage": "Республика Бурятия",
+    "grain": "Элемент OSM",
+    "file": "osm.csv",
+    "format": "CSV",
+    "status": "Собран и обработан",
+    "limitations": "Наполнение зависит от полноты разметки. Точка представляет элемент OSM.",
+    "license": "ODbL 1.0",
+    "record_count": 3601,
+    "fields": [
+      "object_id",
+      "source_id",
+      "source",
+      "name",
+      "object_type",
+      "economic_domain",
+      "municipality_id",
+      "municipality_name",
+      "latitude",
+      "longitude",
+      "address",
+      "observation_date",
+      "collection_date",
+      "data_quality_status",
+      "matched_tag",
+      "source_geometry"
+    ],
+    "missing_pct": {
+      "object_id": 0.0,
+      "source_id": 0.0,
+      "source": 0.0,
+      "name": 32.3,
+      "object_type": 0.0,
+      "economic_domain": 0.0,
+      "municipality_id": 0.03,
+      "municipality_name": 0.03,
+      "latitude": 0.0,
+      "longitude": 0.0,
+      "address": 82.56,
+      "observation_date": 0.0,
+      "collection_date": 0.0,
+      "data_quality_status": 0.0,
+      "matched_tag": 0.0,
+      "source_geometry": 0.0
+    },
+    "received": "2026-12-17T21:25:02+00:00",
+    "units": {
+      "latitude": "градусы WGS 84",
+      "longitude": "градусы WGS 84"
+    }
+  },
+  {
+    "id": "boundaries",
+    "title": "Муниципальные границы",
+    "source": "OpenStreetMap",
+    "url": "https://download.openstreetmap.fr/extracts/russia/siberian_federal_district/buryatia_republic.osm.pbf",
+    "period": "2026-12-17",
+    "coverage": "Республика Бурятия",
+    "grain": "Муниципалитет",
+    "file": "boundaries.geojson",
+    "format": "GEOJSON",
+    "status": "Собран и обработан",
+    "limitations": "Географические координаты WGS 84, порядок долгота и широта.",
+    "license": "ODbL 1.0",
+    "record_count": 23,
+    "fields": [
+      "geometry",
+      "properties"
+    ],
+    "received": "2026-12-17T21:25:02+00:00",
+    "units": {}
+  },
+  {
+    "id": "region",
+    "title": "Граница республики",
+    "source": "OpenStreetMap",
+    "url": "https://download.openstreetmap.fr/extracts/russia/siberian_federal_district/buryatia_republic.osm.pbf",
+    "period": "2026-12-17",
+    "coverage": "Республика Бурятия",
+    "grain": "Субъект РФ",
+    "file": "region.geojson",
+    "format": "GEOJSON",
+    "status": "Собран и обработан",
+    "limitations": "Граница из того же экстракта, что и муниципалитеты.",
+    "license": "ODbL 1.0",
+    "record_count": 1,
+    "fields": [
+      "geometry",
+      "properties"
+    ],
+    "received": "2026-12-17T21:25:02+00:00",
+    "units": {}
+  },
+  {
+    "id": "municipal",
+    "title": "Официальные муниципальные показатели",
+    "source": "Росстат и Бурятстат",
+    "url": "https://rosstat.gov.ru/storage/mediabank/%D0%A1hisl_MO_01-01-2025.xlsx",
+    "period": "2020–2025",
+    "coverage": "Республика Бурятия",
+    "grain": "Муниципалитет",
+    "file": "municipal.csv",
+    "format": "CSV",
+    "status": "Собран и обработан",
+    "limitations": "Годы и единицы по каждому показателю указаны в словаре.",
+    "license": "Условия публикации источника",
+    "record_count": 23,
+    "fields": [
+      "okato",
+      "terson_mo",
+      "municipality",
+      "center",
+      "population",
+      "population_urban",
+      "population_rural",
+      "population_date",
+      "wage",
+      "wage_year",
+      "invest",
+      "invest_year",
+      "msp",
+      "msp_year",
+      "registered",
+      "registered_year"
+    ],
+    "missing_pct": {
+      "okato": 0.0,
+      "terson_mo": 0.0,
+      "municipality": 0.0,
+      "center": 0.0,
+      "population": 0.0,
+      "population_urban": 0.0,
+      "population_rural": 0.0,
+      "population_date": 0.0,
+      "wage": 0.0,
+      "wage_year": 0.0,
+      "invest": 0.0,
+      "invest_year": 0.0,
+      "msp": 0.0,
+      "msp_year": 0.0,
+      "registered": 0.0,
+      "registered_year": 0.0
+    },
+    "received": "2026-12-17T21:25:02+00:00",
+    "units": {
+      "population": "чел.",
+      "wage": "руб./месяц",
+      "invest": "руб./жителя",
+      "msp": "на 10 тыс. жителей",
+      "registered": "чел."
+    }
+  },
+  {
+    "id": "wages",
+    "title": "Начисленная заработная плата",
+    "source": "Бурятстат",
+    "url": "https://03.rosstat.gov.ru/storage/mediabank/10_average_monthly_nominal_zp_2023.pdf",
+    "period": "2023",
+    "coverage": "Республика Бурятия",
+    "grain": "Муниципалитет",
+    "file": null,
+    "format": "PDF / CSV",
+    "status": "Собран частично",
+    "limitations": "Опубликованная таблица по крупным и средним предприятиям и некоммерческим организациям. Использована расшифровка первой колонки ранее полученного PDF.",
+    "license": "Условия публикации источника",
+    "units": {
+      "wage": "руб./месяц"
+    },
+    "record_count": 23,
+    "fields": [
+      "wage",
+      "wage_year"
+    ],
+    "missing_pct": {
+      "wage": 0.0
+    }
+  },
+  {
+    "id": "msp",
+    "title": "Муниципальные показатели МСП",
+    "source": "Бурятстат",
+    "url": "https://03.rosstat.gov.ru/storage/mediabank/1_Number_small_businesses_2023.pdf",
+    "period": "2020",
+    "coverage": "Республика Бурятия",
+    "grain": "Муниципалитет",
+    "file": null,
+    "format": "PDF / CSV",
+    "status": "Собран и обработан",
+    "limitations": "Число субъектов на 10 тыс. жителей.",
+    "license": "Условия публикации источника",
+    "units": {
+      "msp": "на 10 тыс. жителей"
+    },
+    "record_count": 23,
+    "fields": [
+      "msp",
+      "msp_year"
+    ],
+    "missing_pct": {
+      "msp": 0.0
+    }
+  },
+  {
+    "id": "investment",
+    "title": "Инвестиции в основной капитал",
+    "source": "Бурятстат",
+    "url": "https://03.rosstat.gov.ru/storage/mediabank/8_invest_2023.pdf",
+    "period": "2023",
+    "coverage": "Республика Бурятия",
+    "grain": "Муниципалитет",
+    "file": null,
+    "format": "PDF / CSV",
+    "status": "Собран и обработан",
+    "limitations": "Рублей на жителя, за исключением бюджетных средств.",
+    "license": "Условия публикации источника",
+    "units": {
+      "invest": "руб./жителя"
+    },
+    "record_count": 23,
+    "fields": [
+      "invest",
+      "invest_year"
+    ],
+    "missing_pct": {
+      "invest": 0.0
+    }
+  },
+  {
+    "id": "labour",
+    "title": "Занятость и безработица",
+    "source": "Бурятстат",
+    "url": "https://03.rosstat.gov.ru/storage/mediabank/ege2025_05.pdf",
+    "period": "2022–2024",
+    "coverage": "Республика Бурятия",
+    "grain": "Регион и муниципалитет",
+    "file": null,
+    "format": "PDF / CSV",
+    "status": "Собран и обработан",
+    "limitations": "Таблицы 5.2 и 5.26. На муниципальном уровне используется численность незанятых на учёте.",
+    "license": "Условия публикации источника",
+    "units": {
+      "registered": "чел."
+    },
+    "record_count": 23,
+    "fields": [
+      "registered",
+      "registered_year"
+    ],
+    "missing_pct": {
+      "registered": 0.0
+    }
+  },
+  {
+    "id": "macro",
+    "title": "ВРП и региональный рынок труда",
+    "source": "Росстат и Бурятстат",
+    "url": "https://rosstat.gov.ru/storage/mediabank/VRP_s_1998.xlsx",
+    "period": "2016–2024",
+    "coverage": "Республика Бурятия",
+    "grain": "Регион",
+    "file": "macro.csv",
+    "format": "CSV",
+    "status": "Собран и обработан",
+    "limitations": "Номинальный ВРП и индекс физического объёма имеют разные шкалы.",
+    "license": "Условия публикации источника",
+    "record_count": 35,
+    "fields": [
+      "year",
+      "indicator",
+      "value",
+      "unit",
+      "source"
+    ],
+    "missing_pct": {
+      "year": 0.0,
+      "indicator": 0.0,
+      "value": 0.0,
+      "unit": 0.0,
+      "source": 0.0
+    },
+    "received": "2026-12-17T21:25:02+00:00",
+    "units": {
+      "value": "единица указана в поле unit"
+    }
+  },
+  {
+    "id": "sectors",
+    "title": "Отраслевая структура ВРП",
+    "source": "Бурятстат",
+    "url": "https://03.rosstat.gov.ru/storage/mediabank/bur2025_11-vrp.pdf",
+    "period": "2021, 2022, 2023",
+    "coverage": "Республика Бурятия",
+    "grain": "Регион и отрасль",
+    "file": "sectors.csv",
+    "format": "CSV",
+    "status": "Собран и обработан",
+    "limitations": "Доли из публикации, возможны небольшие расхождения из-за округления.",
+    "license": "Условия публикации источника",
+    "record_count": 57,
+    "fields": [
+      "year",
+      "sector",
+      "share",
+      "source"
+    ],
+    "missing_pct": {
+      "year": 0.0,
+      "sector": 0.0,
+      "share": 0.0,
+      "source": 0.0
+    },
+    "received": "2026-12-17T21:25:02+00:00",
+    "units": {
+      "share": "% ВДС"
+    }
+  },
+  {
+    "id": "hh",
+    "title": "Вакансии HeadHunter",
+    "source": "HeadHunter",
+    "url": "https://api.hh.ru/vacancies?area=1118",
+    "period": "—",
+    "coverage": "Республика Бурятия",
+    "grain": "Объявление",
+    "file": null,
+    "format": "—",
+    "status": "Недоступен",
+    "limitations": "В предыдущей попытке региональная выдача вернула HTTP 403.",
+    "license": "Условия API HeadHunter",
+    "units": {}
+  },
+  {
+    "id": "cbr",
+    "title": "Справочник кредитных организаций",
+    "source": "Банк России",
+    "url": "https://www.cbr.ru/banking_sector/credit/",
+    "period": "—",
+    "coverage": "Республика Бурятия",
+    "grain": "Кредитная организация / подразделение",
+    "file": null,
+    "format": "—",
+    "status": "Обнаружен, ещё не обработан",
+    "limitations": "Требуется сопоставление подразделений, банкоматов и объектов OSM.",
+    "license": "Условия публикации источника",
+    "units": {}
+  }
+]
