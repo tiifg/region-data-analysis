@@ -2,7 +2,11 @@
 
 Информационно-аналитическая система для исследования рынка труда, инфраструктуры и муниципальной экономики на открытых данных. Проект практики Санкт-Петербургского государственного университета, направление «Прикладная математика и информатика», кафедра математической теории экономических решений. Автор исследования — Смахтина Яна Анатольевна.
 
-## Запуск
+## Онлайн-атлас
+
+**[Открыть интерактивный дашборд](https://buryatia-economic-atlas.streamlit.app/)** — публичная версия, доступная без регистрации и установки Python. В браузере доступны все десять разделов, интерактивная карта, муниципальные профили, фильтры и экспорт данных.
+
+## Локальный запуск
 
 Для запуска рекомендуется Python 3.12.
 
@@ -87,11 +91,14 @@ python -m pytest -q
 - [Презентация PDF](docs/presentation.pdf) · [PowerPoint](docs/presentation.pptx) · [Исходник Beamer](docs/presentation.tex)
 - [Электронный атлас в браузере](docs/economic_map.html) · [Словарь данных](docs/data_dictionary.md)
 - [Ноутбук](notebooks/Buryatia.ipynb)
+- [Публичный дашборд](https://buryatia-economic-atlas.streamlit.app/)
 - [Репозиторий проекта](https://github.com/tiifg/region-data-analysis)
 
 ## Публикация в Streamlit Community Cloud
 
-Откройте Streamlit Community Cloud, нажмите **Create app → Deploy a public app from GitHub** и заполните параметры. [Инструкция Streamlit](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy)
+Приложение опубликовано: [buryatia-economic-atlas.streamlit.app](https://buryatia-economic-atlas.streamlit.app/). Доступ без авторизации проверен 18 декабря 2026 года.
+
+Для повторного развёртывания откройте Streamlit Community Cloud, нажмите **Create app → Deploy a public app from GitHub** и заполните параметры. [Инструкция Streamlit](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy)
 
 | Параметр | Значение |
 | --- | --- |

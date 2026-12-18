@@ -164,12 +164,27 @@
 \end{itemize}
 \end{frame}
 \begin{frame}{Воспроизводимый результат}
-\texttt{python -m pip install -r requirements.txt}\par
-\texttt{streamlit run app.py}\par
-\vspace{5mm}
-В комплекте интерактивная карта, муниципальная витрина, код подготовки,
-каталог, ноутбук и отчёт.
-\vspace{5mm}\par
-\href{https://github.com/tiifg/region-data-analysis}{Репозиторий проекта на GitHub}
+\textbf{Атлас доступен без регистрации.}\par
+\vspace{2mm}
+\begin{columns}[T]
+\begin{column}{.71\linewidth}
+\textbf{Онлайн-атлас}\par
+\href{https://buryatia-economic-atlas.streamlit.app/}{\textcolor{wine}{\small buryatia-economic-atlas.streamlit.app}}\par
+\vspace{2mm}
+\textbf{Репозиторий проекта}\par
+\href{https://github.com/tiifg/region-data-analysis}{\textcolor{wine}{\small github.com/tiifg/region-data-analysis}}\par
+\vspace{3mm}
+\textbf{Локальный запуск}\par
+{\small\texttt{python -m pip install -r requirements.txt}}\par
+{\small\texttt{python -m streamlit run app.py}}\par
+\end{column}
+\begin{column}{.26\linewidth}
+\centering
+\href{https://buryatia-economic-atlas.streamlit.app/}{\includegraphics[width=\linewidth]{dashboard_qr.png}}\par
+\small Открыть атлас
+\end{column}
+\end{columns}
+\vspace{3mm}
+\small В комплекте карта, витрина, код подготовки, каталог, ноутбук и отчёт.
 \end{frame}
 \end{document}
